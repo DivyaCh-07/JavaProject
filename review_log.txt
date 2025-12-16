@@ -1,0 +1,2 @@
+Wrong: What is the capital of India? (A) Mumbai (B) New Delhi (C) Kolkata (D) Chennai
+Wrong: Which data structure follows FIFO principle? (A) Stack (B) Tree (C) Queue (D) Graph
